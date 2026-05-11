@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SubredditGuessr</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header>
+    <h1>SubredditGuessr</h1>
+    <p class="tagline">Guess which subreddit these posts came from</p>
+    <div class="score-bar">
+      <span>Round <span id="round-num">1</span></span>
+      <span>Score <span id="score">0</span> / <span id="total">0</span></span>
+      <span>Streak <span id="streak">0</span> 🔥</span>
+    </div>
+  </header>
+
+  <main>
+    <div id="loading" class="loading">
+      <div class="spinner"></div>
+      <p>Fetching posts…</p>
+    </div>
+
+    <div id="error-msg" class="error hidden"></div>
+
+    <section id="game" class="hidden">
+      <div id="image-grid" class="image-grid"></div>
+
+      <div id="options" class="options"></div>
+
+      <div id="result" class="result hidden">
+        <div id="result-icon"></div>
+        <p id="result-text"></p>
+        <p id="result-sub"></p>
+        <button id="next-btn">Next Round →</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
